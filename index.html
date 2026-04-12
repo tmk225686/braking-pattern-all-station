@@ -85,7 +85,7 @@
 
     <div class="controls">
       <div class="row">
-        <label>Select CSV files (max 20):</label>
+        <label>Select CSV files (max 35):</label>
         <input type="file" id="csvFiles" accept=".csv" multiple />
       </div>
 
@@ -341,7 +341,7 @@ const signalPlugin = {
 Chart.register(signalPlugin);
 
 async function run(){
-  const files=[...csvFiles.files].slice(0,20);
+  const files=[...csvFiles.files].slice(0,35);
   const st=stationInput.value.trim().toLowerCase();
   const dir=dirSelect.value;
   const back=+backDistInput.value;
